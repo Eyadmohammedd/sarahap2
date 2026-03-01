@@ -51,8 +51,12 @@ const userSchema = new mongoose.Schema(
     },
     profilePicture: String,
     coverprofilePicture: [String],
-    otp: Number,
+    otp: String,
     otpExpires: Date,
+    otpAttempts: {
+      type: Number,
+      default: 0,
+    },
     isVerified: {
       type: Boolean,
       default: false,
